@@ -1,8 +1,8 @@
 """Grade the draft replies blind, with a rubric.
 
-  uv run python judge.py prepare           # write runs/main/judge/batch1.md, batch2.md and key.json (no API calls)
-  uv run python judge.py grade             # grade each batch with Claude Opus 5.5 through the Anthropic API (costs money)
-  uv run python final.py                   # unblind and combine with cost and triage
+  uv run python src/judge.py prepare           # write runs/main/judge/batch1.md, batch2.md and key.json (no API calls)
+  uv run python src/judge.py grade             # grade each batch with Claude Opus 5.5 through the Anthropic API (costs money)
+  uv run python src/final.py                   # unblind and combine with cost and triage
 
 In the published run (2026-11-25), the batches were graded by Claude Opus 5.5 running as an isolated agent
 with only the batch prompt as context and no tools, not through the API. `grade` is the API equivalent,

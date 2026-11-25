@@ -13,7 +13,7 @@ from pathlib import Path
 
 import yaml
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent   # the repo root: data/ and config.yaml live there
 DATA = HERE / "data"
 ORDERS = json.loads((DATA / "orders.json").read_text())
 PRICES = (DATA / "prices.yaml").read_text()

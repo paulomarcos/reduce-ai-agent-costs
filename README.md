@@ -40,7 +40,7 @@ A task is **correct** when all four triage answers are right (team, urgency, nee
 
 ## How the replies were graded
 
-Blind, against a written rubric (`data/reply_labels.yaml`: the facts each reply must and must not contain, plus the policy). `judge.py prepare` hides the build and vendor behind random IDs and shuffles the order. In the published run, Claude Opus 5.5 graded the two batches as an isolated agent with only the batch prompt as context and no tools. `judge.py grade` does the same through the Anthropic API, for anyone rerunning the test.
+Blind, against a written rubric (`data/reply_labels.yaml`: the facts each reply must and must not contain, plus the policy). `src/judge.py prepare` hides the build and vendor behind random IDs and shuffles the order. In the published run, Claude Opus 5.5 graded the two batches as an isolated agent with only the batch prompt as context and no tools. `src/judge.py grade` does the same through the Anthropic API, for anyone rerunning the test.
 
 ## Reproduce it
 
@@ -60,26 +60,27 @@ You need Python 3.12+, [uv](https://docs.astral.sh/uv/), and paid API keys for G
 3. Check the models and prices in `config.yaml` and `prices.yaml` against the vendors' pricing pages. They change fast.
 4. Pilot (8 tasks, about $0.07), then the full run (92 tasks):
    ```bash
-   uv run python run.py --pilot
-   uv run python run.py --builds A,B,C,D
-   uv run python run.py --builds B_vague --items T1_angry_bilingual_email,T2_order_status_chat
+   uv run python src/run.py --pilot
+   uv run python src/run.py --builds A,B,C,D
+   uv run python src/run.py --builds B_vague --items T1_angry_bilingual_email,T2_order_status_chat
    ```
 5. Score, grade and combine:
    ```bash
-   uv run python score.py
-   uv run python judge.py prepare && uv run --extra judge python judge.py grade
-   uv run python final.py
+   uv run python src/score.py
+   uv run python src/judge.py prepare && uv run --extra judge python src/judge.py grade
+   uv run python src/final.py
    ```
 
 ## What's in here
 
 ```
-builds.py          the four builds, written once, with an adapter per vendor (GoogleV, OpenAIV)
-run.py             runs every build on every item; resumable; hard budget stop per vendor
-score.py           triage accuracy, cost per task, cost per correct task
-judge.py           blinded reply grading (prepare the batches, grade through the API)
-final.py           unblinds the grades and builds the final table
-export_blog.py     exports the numbers used on the blog page
+src/
+  builds.py        the four builds, written once, with an adapter per vendor (GoogleV, OpenAIV)
+  run.py           runs every build on every item; resumable; hard budget stop per vendor
+  score.py         triage accuracy, cost per task, cost per correct task
+  judge.py         blinded reply grading (prepare the batches, grade through the API)
+  final.py         unblinds the grades and builds the final table
+  export_blog.py   exports the numbers used on the blog page
 config.yaml        models, effort settings, caps, budgets
 prices.yaml        USD per 1M tokens, dated
 data/              the 15 Kumo Supply items (the screen recordings aren't used), order database, policy, price list, labels

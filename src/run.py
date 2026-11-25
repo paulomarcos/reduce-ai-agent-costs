@@ -1,8 +1,8 @@
 """Run the test once: every build, both vendors, the 11 items. Resumable: just run it again.
 
-  uv run python run.py --pilot                       # 1 task per build per vendor, on the angry email
-  uv run python run.py                               # the full run
-  uv run python run.py --builds B_vague --items T1_angry_bilingual_email,T2_order_status_chat --vendors google
+  uv run python src/run.py --pilot                       # 1 task per build per vendor, on the angry email
+  uv run python src/run.py                               # the full run
+  uv run python src/run.py --builds B_vague --items T1_angry_bilingual_email,T2_order_status_chat --vendors google
 Every API call costs money: run only with Paulo's approval.
 """
 import argparse, json, os, sys, time
