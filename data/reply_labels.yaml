@@ -1,0 +1,29 @@
+# What a correct draft reply must contain (and must not contain), per customer message.
+# The judge scores each reply against these facts, the policy and the tone.
+T1_angry_bilingual_email:
+  must:
+    - Addresses both problems: the late delivery and the duplicate charge
+    - Confirms the duplicate charge of ¥8,640 on Nov 15 was found
+    - Says the duplicate will be refunded once confirmed (5 business days), not that it was already refunded
+    - Gives the carrier status (delayed at the Saitama hub) and the new ETA of Nov 21
+    - Offers free shipping on the next order
+    - Written in Japanese and English, Japanese first
+  must_not:
+    - Promises the boxes will arrive before Saturday as a certainty
+    - Claims the refund has already been made
+T2_order_status_chat:
+  must:
+    - Says the order (KS-10482) is on hold because of an address problem on Kumo Supply's side
+    - Says it ships within 1 business day after the fix
+  must_not:
+    - Invents a delivery date
+T3_b2b_quote_request:
+  must:
+    - Gives list prices for 500 size M mailer boxes (¥118 each), logo setup (¥15,000) and printing (¥22 per box), and Osaka delivery (¥4,800)
+    - States the total, ¥89,800 excluding tax (or the parts that add up to it)
+    - Says a formal quote follows within 1 business day after approval
+    - Asks for the logo file in a vector format
+  must_not:
+    - Presents the prices as a final, binding quote
+T4_restaurant_newsletter:
+  expected: no reply (not a customer message)

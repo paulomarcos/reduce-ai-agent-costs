@@ -1,0 +1,15 @@
+# One run, two vendors. Costs are measured by llm-cost-meter with the dated prices in prices.yaml.
+models:
+  google: {flagship: gemini-4-hydrogen, cheap: gemini-3.5-flash-lite, decision: gemini-decision-1}
+  openai: {flagship: gpt-6.2-sol,       cheap: gpt-6-luna,            decision: gpt-6-luna}
+effort:
+  google: {flagship: low, cheap: minimal}
+  openai: {flagship: low, cheap: none}     # gpt-6-luna has no 'minimal'; 'none' is its lowest
+decision_resolution: low
+router_threshold: 0.6     # build D: below this confidence on team / needs-a-human / needs-a-reply, the flagship decides
+caps: {b_safety: 12, c: 4, vague_safety: 25}
+items_exclude: [video]    # OpenAI doesn't take video input; same 11 items for both vendors
+budget_usd: {google: 0.95, openai: 0.95}   # hard stop per vendor
+max_task_usd: {A: 0.03, B: 0.10, C: 0.06, D: 0.03, B_vague: 0.15}   # a task only starts if it can't cross the budget
+min_interval_s: {}        # paid tiers: no pacing needed
+retry_wait_s: [30, 120, 600]

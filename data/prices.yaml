@@ -1,0 +1,9 @@
+# Kumo Supply price list (fictional). JPY, excluding consumption tax.
+mailer_box_kraft_M:            # 250 x 180 x 60 mm
+  unit_price: {1-99: 160, 100-499: 132, 500-1999: 118}
+logo_print:
+  setup_fee_once: 15000        # per design
+  per_box: 22                  # one colour, lid only
+delivery:
+  osaka_per_500_boxes: 4800
+lead_time_business_days: 10

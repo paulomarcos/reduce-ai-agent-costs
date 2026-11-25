@@ -1,0 +1,20 @@
+[project]
+name = "reduce-ai-agent-costs"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.6.1",
+    "llm-cost-meter",
+    "openai>=3.59.0",
+    "pillow>=13.0.0",
+    "pypdfium2>=5.15.2",
+    "pyyaml>=6.0.4",
+]
+
+[project.optional-dependencies]
+judge = [
+    "anthropic>=2.14.0",
+]
+
+[tool.uv.sources]
+llm-cost-meter = { path = "../llm-cost-meter", editable = true }

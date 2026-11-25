@@ -1,0 +1,42 @@
+{
+  "_note": "Fictional order database for Kumo Supply. Every order matches an item in data/items/. Today is 2026-11-20.",
+  "KS-10391": {
+    "customer": "Haruka Mori", "email": "haruka.mori.88@example.jp",
+    "items": [{"sku": "BOX-KRF-M", "name": "Kraft box, size M", "qty": 40, "unit_price_jpy": 216}],
+    "total_jpy": 8640, "ordered": "2026-11-14",
+    "payments": [{"date": "2026-11-14", "amount_jpy": 8640, "status": "paid"},
+                 {"date": "2026-11-15", "amount_jpy": 8640, "status": "paid", "note": "duplicate charge: checkout retried after a 'payment failed' error"}],
+    "shipping": {"carrier": "Hikari Express", "tracking": "HX-88213307", "status": "delayed",
+                 "last_scan": "2026-11-15 Saitama sorting hub", "carrier_note": "backlog at Saitama hub", "new_eta": "2026-11-21"}
+  },
+  "KS-10482": {
+    "customer": "website chat visitor (account not linked)",
+    "items": [{"sku": "TAPE-CLR-6", "name": "Clear packing tape x6", "qty": 2, "unit_price_jpy": 2340}],
+    "total_jpy": 4680, "ordered": "2026-11-16",
+    "payments": [{"date": "2026-11-16", "amount_jpy": 4680, "status": "paid"}],
+    "shipping": {"carrier": "Hikari Express", "tracking": null, "status": "label_created",
+                 "warehouse_note": "on hold since 2026-11-17: carrier portal rejected the address (ERR_ADDR_SCHEMA_V3). Tech team fixing; ships within 1 business day after the fix.", "new_eta": null}
+  },
+  "KS-10377": {
+    "customer": "Emily Tanaka-Hughes", "email": "emily.th@example.com",
+    "items": [{"sku": "MG-STN-12", "name": "Stoneware mug", "qty": 12, "unit_price_jpy": 1800}],
+    "total_jpy": 21600, "ordered": "2026-11-12",
+    "payments": [{"date": "2026-11-12", "amount_jpy": 21600, "status": "paid"}],
+    "shipping": {"carrier": "Hikari Express", "tracking": "HX-88197741", "status": "delivered", "delivered": "2026-11-18"},
+    "claims": [{"opened": "2026-11-19", "type": "damage", "amount_jpy": 5400, "status": "awaiting review"}]
+  },
+  "KS-10466": {
+    "customer": "Yamada T.",
+    "items": [{"sku": "BOX-KRF-S", "name": "Kraft box, size S", "qty": 2, "unit_price_jpy": 1650}],
+    "total_jpy": 3300, "ordered": "2026-11-19",
+    "payments": [{"date": "2026-11-19", "amount_jpy": 3300, "status": "paid"}],
+    "shipping": {"carrier": "Hikari Express", "tracking": null, "status": "label_failed", "warehouse_note": "label creation failed (ERR_ADDR_SCHEMA_V3)"}
+  },
+  "KS-10455": {
+    "customer": "Sato K.",
+    "items": [{"sku": "DISH-SET-4", "name": "Tableware set (fragile)", "qty": 1, "unit_price_jpy": 6200}],
+    "total_jpy": 6200, "ordered": "2026-11-18",
+    "payments": [{"date": "2026-11-18", "amount_jpy": 6200, "status": "paid"}],
+    "shipping": {"carrier": "Hikari Express", "tracking": "HX-88220415", "status": "label_unreadable", "warehouse_note": "postal code on the label covered by a stain; needs a reprint before pickup"}
+  }
+}

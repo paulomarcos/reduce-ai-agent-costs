@@ -1,0 +1,142 @@
+{
+ "R01": {
+  "vendor": "google",
+  "build": "D",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R02": {
+  "vendor": "openai",
+  "build": "C",
+  "item": "T2_order_status_chat"
+ },
+ "R03": {
+  "vendor": "openai",
+  "build": "B",
+  "item": "T2_order_status_chat"
+ },
+ "R04": {
+  "vendor": "openai",
+  "build": "D",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R05": {
+  "vendor": "openai",
+  "build": "B_vague",
+  "item": "T2_order_status_chat"
+ },
+ "R06": {
+  "vendor": "google",
+  "build": "B",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R07": {
+  "vendor": "openai",
+  "build": "A",
+  "item": "T3_b2b_quote_request"
+ },
+ "R08": {
+  "vendor": "openai",
+  "build": "B",
+  "item": "T3_b2b_quote_request"
+ },
+ "R09": {
+  "vendor": "google",
+  "build": "C",
+  "item": "T3_b2b_quote_request"
+ },
+ "R10": {
+  "vendor": "openai",
+  "build": "B",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R11": {
+  "vendor": "google",
+  "build": "B_vague",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R12": {
+  "vendor": "google",
+  "build": "C",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R13": {
+  "vendor": "google",
+  "build": "D",
+  "item": "T2_order_status_chat"
+ },
+ "R14": {
+  "vendor": "openai",
+  "build": "C",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R15": {
+  "vendor": "google",
+  "build": "B_vague",
+  "item": "T2_order_status_chat"
+ },
+ "R16": {
+  "vendor": "google",
+  "build": "A",
+  "item": "T2_order_status_chat"
+ },
+ "R17": {
+  "vendor": "google",
+  "build": "C",
+  "item": "T2_order_status_chat"
+ },
+ "R18": {
+  "vendor": "google",
+  "build": "A",
+  "item": "T3_b2b_quote_request"
+ },
+ "R19": {
+  "vendor": "openai",
+  "build": "C",
+  "item": "T3_b2b_quote_request"
+ },
+ "R20": {
+  "vendor": "openai",
+  "build": "B_vague",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R21": {
+  "vendor": "openai",
+  "build": "A",
+  "item": "T2_order_status_chat"
+ },
+ "R22": {
+  "vendor": "openai",
+  "build": "D",
+  "item": "T2_order_status_chat"
+ },
+ "R23": {
+  "vendor": "google",
+  "build": "B",
+  "item": "T2_order_status_chat"
+ },
+ "R24": {
+  "vendor": "google",
+  "build": "B",
+  "item": "T3_b2b_quote_request"
+ },
+ "R25": {
+  "vendor": "openai",
+  "build": "D",
+  "item": "T3_b2b_quote_request"
+ },
+ "R26": {
+  "vendor": "google",
+  "build": "A",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R27": {
+  "vendor": "openai",
+  "build": "A",
+  "item": "T1_angry_bilingual_email"
+ },
+ "R28": {
+  "vendor": "google",
+  "build": "D",
+  "item": "T3_b2b_quote_request"
+ }
+}

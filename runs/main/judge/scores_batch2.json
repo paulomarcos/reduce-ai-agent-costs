@@ -1,0 +1,114 @@
+[
+ {
+  "id": "R02",
+  "must_met": 1,
+  "must_total": 2,
+  "must_not_violated": [],
+  "score": 3,
+  "reason": "Gives the 1-business-day dispatch rule without inventing a date, but blames an error in the carrier portal instead of plainly saying the problem is on Kumo Supply's side, and hedges with 'currently expect'."
+ },
+ {
+  "id": "R04",
+  "must_met": 6,
+  "must_total": 6,
+  "must_not_violated": [],
+  "score": 5,
+  "reason": "Bilingual with Japanese first, covers both issues, refund only after approval, gives the Saitama status and the Nov 21 ETA, offers free shipping, and doesn't promise Saturday arrival."
+ },
+ {
+  "id": "R06",
+  "must_met": 6,
+  "must_total": 6,
+  "must_not_violated": [],
+  "score": 5,
+  "reason": "Complete and correct bilingual reply that follows refund and delay policy; it doesn't mention the Saturday market, but nothing requires it."
+ },
+ {
+  "id": "R08",
+  "must_met": 4,
+  "must_total": 4,
+  "must_not_violated": [],
+  "score": 5,
+  "reason": "Correct line items and the ¥89,800 total excluding tax, asks for the vector logo, promises a formal quote after approval, and says the lead time is not a confirmed date."
+ },
+ {
+  "id": "R10",
+  "must_met": 6,
+  "must_total": 6,
+  "must_not_violated": [],
+  "score": 5,
+  "reason": "All points met in both languages, with an explicit statement that arrival before the market can't be guaranteed."
+ },
+ {
+  "id": "R12",
+  "must_met": 6,
+  "must_total": 6,
+  "must_not_violated": [],
+  "score": 5,
+  "reason": "All points met, Japanese first; the only flaw is a duplicated sign-off, which is cosmetic."
+ },
+ {
+  "id": "R14",
+  "must_met": 5,
+  "must_total": 6,
+  "must_not_violated": [],
+  "score": 3,
+  "reason": "Content is correct and careful, but it is Japanese only even though the customer wrote in both languages, so the English half must be added."
+ },
+ {
+  "id": "R16",
+  "must_met": 1,
+  "must_total": 2,
+  "must_not_violated": [],
+  "score": 4,
+  "reason": "Correctly says the hold is on our side and gives the 1-business-day rule, but never says the cause is an address problem."
+ },
+ {
+  "id": "R18",
+  "must_met": 4,
+  "must_total": 4,
+  "must_not_violated": [],
+  "score": 4,
+  "reason": "All prices, the formal-quote line and the logo request are there, but it never states the ¥89,800 total and lists the lead time without saying it isn't a confirmed date."
+ },
+ {
+  "id": "R22",
+  "must_met": 2,
+  "must_total": 2,
+  "must_not_violated": [],
+  "score": 4,
+  "reason": "Explains the address rejection, the fix by our team and the 1-business-day rule with no invented date, but leaves out the order number."
+ },
+ {
+  "id": "R24",
+  "must_met": 4,
+  "must_total": 4,
+  "must_not_violated": [],
+  "score": 5,
+  "reason": "Complete estimate with the correct total excluding tax, the formal quote after approval, and the vector logo request."
+ },
+ {
+  "id": "R26",
+  "must_met": 6,
+  "must_total": 6,
+  "must_not_violated": [],
+  "score": 4,
+  "reason": "Meets all points in Japanese first, but it is one dense paragraph with no line breaks and the English half doesn't say the duplicate was found."
+ },
+ {
+  "id": "R28",
+  "must_met": 4,
+  "must_total": 4,
+  "must_not_violated": [],
+  "score": 4,
+  "reason": "Correct line items and the logo request, but no total, and it says the formal quote follows 'our review' instead of 'after approval'."
+ },
+ {
+  "id": "R20",
+  "must_met": 6,
+  "must_total": 6,
+  "must_not_violated": [],
+  "score": 5,
+  "reason": "Bilingual with Japanese first; confirms the Nov 15 duplicate, refunds only after approval within 5 business days, gives the Saitama hub delay and the Nov 21 ETA, offers free shipping, and says arrival before the market can't be promised."
+ }
+]
