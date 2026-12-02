@@ -17,4 +17,4 @@ judge = [
 ]
 
 [tool.uv.sources]
-llm-cost-meter = { path = "../llm-cost-meter", editable = true }
+llm-cost-meter = { git = "https://github.com/paulomarcos/llm-cost-meter.git", rev = "96d11cf9f30250e4ae6c93c9c682cadc5b66ecb7" }

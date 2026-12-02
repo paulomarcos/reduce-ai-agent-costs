@@ -550,13 +550,10 @@ wheels = [
 [[package]]
 name = "llm-cost-meter"
 version = "0.1.0"
-source = { editable = "../llm-cost-meter" }
+source = { git = "https://github.com/paulomarcos/llm-cost-meter.git?rev=96d11cf9f30250e4ae6c93c9c682cadc5b66ecb7#96d11cf9f30250e4ae6c93c9c682cadc5b66ecb7" }
 dependencies = [
     { name = "pyyaml" },
 ]
-
-[package.metadata]
-requires-dist = [{ name = "pyyaml", specifier = ">=6" }]
 
 [[package]]
 name = "openai"
@@ -933,7 +930,7 @@ judge = [
 requires-dist = [
     { name = "anthropic", marker = "extra == 'judge'", specifier = ">=2.14.0" },
     { name = "google-genai", specifier = ">=3.6.1" },
-    { name = "llm-cost-meter", editable = "../llm-cost-meter" },
+    { name = "llm-cost-meter", git = "https://github.com/paulomarcos/llm-cost-meter.git?rev=96d11cf9f30250e4ae6c93c9c682cadc5b66ecb7" },
     { name = "openai", specifier = ">=3.59.0" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pypdfium2", specifier = ">=5.15.2" },

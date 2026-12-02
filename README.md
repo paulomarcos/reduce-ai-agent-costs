@@ -46,10 +46,9 @@ Blind, against a written rubric (`data/reply_labels.yaml`: the facts each reply 
 
 You need Python 3.12+, [uv](https://docs.astral.sh/uv/), and paid API keys for Google (Gemini) and OpenAI. The full run cost us $0.63; the runner has a hard stop per vendor.
 
-1. Clone this repo **and** [llm-cost-meter](https://github.com/paulomarcos/llm-cost-meter) next to it (the cost meter is a path dependency for now):
+1. Clone this repo and install. `uv sync` also installs [llm-cost-meter](https://github.com/paulomarcos/llm-cost-meter), pinned to the exact commit used in the test:
    ```bash
    git clone https://github.com/paulomarcos/reduce-ai-agent-costs.git
-   git clone https://github.com/paulomarcos/llm-cost-meter.git
    cd reduce-ai-agent-costs && uv sync
    ```
 2. Put your keys in `.env` (git-ignored, never commit it):
